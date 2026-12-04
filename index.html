@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicBlast - Music Festival</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2 class="logo">♫ MUSIC<span>BLAST</span></h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#trailer">Trailer</a>
+        <a href="#register">Register</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p class="tagline">THE ULTIMATE MUSIC EXPERIENCE</p>
+    <h1>LET THE NIGHT PLAY.</h1>
+    <p>One stage. Incredible music. Unforgettable memories.</p>
+    <a href="#register" class="btn">REGISTER NOW ↗</a>
+
+    <div class="event-info">
+        <span>20 MARCH 2027</span>
+        <span>COIMBATORE, INDIA</span>
+    </div>
+</section>
+
+<section class="countdown-section" id="about">
+    <h2>COUNTDOWN TO MUSICBLAST</h2>
+    <div class="countdown">
+        <div><h2 id="days">00</h2><p>DAYS</p></div>
+        <div><h2 id="hours">00</h2><p>HOURS</p></div>
+        <div><h2 id="minutes">00</h2><p>MINUTES</p></div>
+        <div><h2 id="seconds">00</h2><p>SECONDS</p></div>
+    </div>
+</section>
+
+<section class="artists">
+    <h2>OUR ARTISTS</h2>
+    <div class="artist-container">
+        <div class="artist">
+            <h3>DJ NOVA</h3>
+            <p>EDM / ELECTRONIC</p>
+        </div>
+        <div class="artist">
+            <h3>THE RIOT</h3>
+            <p>LIVE / POP</p>
+        </div>
+        <div class="artist">
+            <h3>NEON V</h3>
+            <p>HOUSE / TECHNO</p>
+        </div>
+    </div>
+    <p class="note">Artist names are fictional for this project.</p>
+</section>
+
+
+<section id="trailer">
+    <h2>Festival Trailer</h2>
+
+    <div class="video-container">
+        <iframe
+            src="https://www.youtube.com/embed/PEpDpdQBgRE"
+            title="MusicBlast Festival Trailer"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+</section>
+
+<section class="schedule">
+    <h2>EVENT SCHEDULE</h2>
+    <div class="schedule-item">
+        <strong>05:00 PM</strong>
+        <div><h3>GATES OPEN</h3><p>Welcome to MusicBlast!</p></div>
+    </div>
+    <div class="schedule-item">
+        <strong>06:30 PM</strong>
+        <div><h3>THE RIOT</h3><p>Live music performance.</p></div>
+    </div>
+    <div class="schedule-item">
+        <strong>08:00 PM</strong>
+        <div><h3>DJ NOVA</h3><p>Electronic music experience.</p></div>
+    </div>
+</section>
+
+<section class="tickets">
+    <h2>CHOOSE YOUR PASS</h2>
+    <div class="ticket-container">
+        <div class="ticket">
+            <h3>GENERAL PASS</h3>
+            <h2>₹499</h2>
+            <p>Festival entry</p>
+            <p>All performances</p>
+            <a href="#register" class="btn">SELECT</a>
+        </div>
+
+        <div class="ticket featured">
+            <h3>VIP PASS</h3>
+            <h2>₹999</h2>
+            <p>Priority entry</p>
+            <p>Premium viewing zone</p>
+            <a href="#register" class="btn">SELECT</a>
+        </div>
+    </div>
+    <p class="note">Sample prices for academic demonstration only.</p>
+</section>
+
+<section class="registration" id="register">
+    <h2>JOIN THE MUSICBLAST!</h2>
+
+    <form id="registrationForm">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number"
+               maxlength="10" required>
+
+        <label>Ticket Type</label>
+        <select id="ticket" required>
+            <option value="">Select ticket</option>
+            <option value="General">General - ₹499</option>
+            <option value="VIP">VIP - ₹999</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <select id="quantity">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </select>
+
+        <label class="terms">
+            <input type="checkbox" id="terms" required>
+            I confirm my details are correct.
+        </label>
+
+        <p id="errorMessage"></p>
+
+        <button type="submit" class="btn">COMPLETE REGISTRATION</button>
+    </form>
+</section>
+
+<footer>
+    <h2>MUSICBLAST ♫</h2>
+    <p>FEEL THE BEAT. LIVE THE MOMENT.</p>
+    <p>© 2027 MusicBlast | Student Project</p>
+</footer>
+
+</body>
+</html>

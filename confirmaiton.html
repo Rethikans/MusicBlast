@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful - MusicBlast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="registration">
+    <h1 style="color:#ff684d">♫ MUSICBLAST</h1>
+
+    <h2 style="margin-top:30px">
+        REGISTRATION SUCCESSFUL!
+    </h2>
+
+    <p style="margin-top:20px">
+        Thank you for registering.
+        Get ready for an unforgettable musical night!
+    </p>
+
+    <div id="bookingDetails"
+         style="max-width:450px;margin:30px auto;
+         padding:25px;background:#29272d;text-align:left">
+    </div>
+
+    <a href="index.html" class="btn">
+        BACK TO HOME
+    </a>
+</section>
+
+<script>
+    const saved = sessionStorage.getItem(
+        "musicBlastRegistration"
+    );
+
+    const details = document.getElementById("bookingDetails");
+
+    if (saved) {
+
+        const data = JSON.parse(saved);
+
+        details.innerHTML = `
+            <h3>YOUR REGISTRATION DETAILS</h3>
+            <p>Registration ID: ${data.id}</p>
+            <p>Name: ${data.name}</p>
+            <p>Email: ${data.email}</p>
+            <p>Ticket: ${data.ticket}</p>
+            <p>Quantity: ${data.quantity}</p>
+        `;
+
+    } else {
+
+        details.textContent =
+            "No registration found. Please register first.";
+
+    }
+</script>
+
+</body>
+</html>
