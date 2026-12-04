@@ -341,3 +341,6 @@ footer p {
     border: none;
     display: block;
 }
+.trailer h2 {
+    text-align: center;
+}
