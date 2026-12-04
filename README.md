@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 
 # MusicBlast - Music Festival Website
